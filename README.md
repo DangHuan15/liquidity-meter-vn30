@@ -149,7 +149,7 @@ Ngoài giờ giao dịch, collector có thể kết nối nhưng không nhận �
 ## Lưu ý dữ liệu
 
 - `data_sample/` được đóng gói cùng dự án để người đọc có thể chạy và xem lịch sử ngay.
-- `raw_data_release/` chứa bản sao raw chia thành các phần dưới 25 MiB. Hướng dẫn ghép file và checksum nằm trong `raw_data_release/README.md`.
+- `raw_data_release/` chứa bản sao raw chia thành các phần dưới 25 MiB. Hướng dẫn ghép file và checksum nằm trong `raw_data_release/README.md`. Thư mục này dùng để đối chiếu dữ liệu gốc đã thu thập trước đó vì file raw chứa dữ liệu lớn không up lên được. Khi pull code về chạy thì vẫn tiến hành thu thập dữ liệu realtime từ thời điểm chạy.
 - Việc thêm hoặc tải các phần raw không thay đổi dữ liệu vận hành trong `backend/data/`.
 - Một số chỉ số cần tối thiểu năm phiên lịch sử và một quote hiện tại hợp lệ mới có thể tính điểm.
 
