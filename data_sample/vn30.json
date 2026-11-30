@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "universe_code": "VN30",
+  "generated_at": "2026-12-01T00:45:25.419006+07:00",
+  "source": "SSI universe cache",
+  "symbols": [
+    {
+      "symbol": "ACB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Á Châu",
+      "name_en": "Asia Commercial Joint Stock Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "BID",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam",
+      "name_en": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "BSR",
+      "name_vi": "Công ty Cổ phần - Tổng Công ty Lọc Hoá dầu Việt Nam",
+      "name_en": "PetroVietnam Refining and Petrochemical Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "CTG",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Công thương Việt Nam",
+      "name_en": "Vietnam Joint Stock Commercial Bank For Industry and Trade",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "FPT",
+      "name_vi": "Công ty Cổ phần FPT",
+      "name_en": "FPT Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "GAS",
+      "name_vi": "Tổng Công ty Khí Việt Nam - Công ty Cổ phần",
+      "name_en": "PetroVietnam Gas Joint Stock Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "GVR",
+      "name_vi": "Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần",
+      "name_en": "Viet Nam Rubber Group - Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "HDB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Phát Triển Thành phố Hồ Chí Minh",
+      "name_en": "Ho Chi Minh City Development Joint Stock Commercial Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "HPG",
+      "name_vi": "Công ty Cổ phần Tập đoàn Hòa Phát",
+      "name_en": "Hoa Phat Group Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "LPB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam",
+      "name_en": "Fortune Vietnam Joint Stock Commercial Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "MBB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Quân đội",
+      "name_en": "Military Commercial Joint Stock Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "MCH",
+      "name_vi": "Công ty Cổ phần Hàng Tiêu Dùng MaSan",
+      "name_en": "Masan Consumer Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "MSN",
+      "name_vi": "Công ty Cổ phần Tập đoàn Masan",
+      "name_en": "Masan Group Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "MWG",
+      "name_vi": "Công ty Cổ phần Đầu tư Thế Giới Di Động",
+      "name_en": "Mobile World Investment Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "SAB",
+      "name_vi": "Tổng Công ty Cổ phần Bia - Rượu - Nước Giải khát Sài Gòn",
+      "name_en": "Saigon Beer - Alcohol - Beverage Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "SHB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội",
+      "name_en": "Saigon - Hanoi Commercial Joint Stock Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "SSB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Đông Nam Á",
+      "name_en": "Southeast Asia Commercial Joint Stock Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "SSI",
+      "name_vi": "Công ty Cổ phần Chứng khoán SSI",
+      "name_en": "SSI Securities Corporation",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "STB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc",
+      "name_en": "Saigon Treasure Commercial Joint Stock Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "TCB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam",
+      "name_en": "Vietnam Technological And Commercial Joint Stock Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "TCX",
+      "name_vi": "Công ty Cổ phần Chứng khoán Kỹ Thương",
+      "name_en": "Techcom Securities Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VCB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam",
+      "name_en": "Joint Stock Commercial Bank For Foreign Trade Of Vietnam",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VHM",
+      "name_vi": "Công ty Cổ phần Vinhomes",
+      "name_en": "Vinhomes Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VIB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam",
+      "name_en": "Viet Nam International Commercial Joint Stock Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VIC",
+      "name_vi": "Tập đoàn Vingroup - Công ty CP",
+      "name_en": "VinGroup Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VJC",
+      "name_vi": "Công ty Cổ phần Hàng không Vietjet",
+      "name_en": "VietJet Aviation Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VNM",
+      "name_vi": "Công ty Cổ phần Sữa Việt Nam",
+      "name_en": "Vietnam Dairy Products Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VPB",
+      "name_vi": "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng",
+      "name_en": "Vietnam Prosperity Joint Stock Commercial Bank",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VPL",
+      "name_vi": "Công ty Cổ phần Vinpearl",
+      "name_en": "Vinpearl Joint Stock Company",
+      "board": "HOSE"
+    },
+    {
+      "symbol": "VRE",
+      "name_vi": "Công ty Cổ phần Vincom Retail",
+      "name_en": "Vincom Retail Joint Stock Company",
+      "board": "HOSE"
+    }
+  ]
+}

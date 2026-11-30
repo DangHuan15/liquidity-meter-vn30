@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-01T01:37:41.9355027+07:00",
+  "archive_name": "Liquidity_Meter_Raw_2026-11-26_to_2026-11-30.zip",
+  "archive_size": 60165235,
+  "archive_sha256": "DE98948520164730AEBCB712502D0F81A4DC6FF6E078F44454EEF7B1C737FDED",
+  "chunk_size_bytes": 25165824,
+  "source_files": [
+    {
+      "name": "stream.jsonl",
+      "relative_path": "stream.jsonl",
+      "size": 494103301,
+      "sha256": "AC97B0A103C850D3E2CA95AE8C6F3D322FBBD1302F8928AA9734C4DBB4C49644"
+    },
+    {
+      "name": "stream.jsonl.date",
+      "relative_path": "stream.jsonl.date",
+      "size": 11,
+      "sha256": "C08029F16276708BB2B6312DDE5B0CE3FEC8D2980DFBC3F8AFE2009F1AEF81E9"
+    },
+    {
+      "name": "stream-2026-11-26.jsonl",
+      "relative_path": "archive\\stream-2026-11-26.jsonl",
+      "size": 373757803,
+      "sha256": "B13F8BB60B20A774F4BDBBBC12C90976E2705D3197E6DA255CA5BC554BA70A58"
+    },
+    {
+      "name": "stream-2026-11-27.jsonl",
+      "relative_path": "archive\\stream-2026-11-27.jsonl",
+      "size": 229369203,
+      "sha256": "46C378BE03B61D176828654D177DBDFB45646D58B9AD47B00B033A6A5BC70785"
+    }
+  ],
+  "parts": [
+    {
+      "name": "Liquidity_Meter_Raw.zip.001",
+      "size": 25165824,
+      "sha256": "DA3E95E40C8435E6AB145335EF0D3896D0B3ED73F08EBFECE62BE618BD158C87"
+    },
+    {
+      "name": "Liquidity_Meter_Raw.zip.002",
+      "size": 25165824,
+      "sha256": "B3156E6DE8A3960708332FA8B9D29296DFA58A36D507B8C4F93D0E11E88601C2"
+    },
+    {
+      "name": "Liquidity_Meter_Raw.zip.003",
+      "size": 9833587,
+      "sha256": "A96402A88207157717C61F1A92709AEA7F280612A26F38015F98FBE2C5FC70A1"
+    }
+  ]
+}

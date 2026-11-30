@@ -1,0 +1,48 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE and editor caches
+.idea/
+.vscode/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Test caches
+.pytest_cache/
+.pytest_tmp_vn30/
+
+# Backups and temporary files
+.sentinel-backups/
+collector.lock
+*.lock
+static.zip
+
+# Runtime logs
+*.log
+logs/
+
+# Runtime data and outputs
+backend/data/
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+
+# Curated, minute-sampled history intentionally shipped for grading.
+!data_sample/
+!data_sample/*.jsonl
+!data_sample/*.json
+!data_sample/*.md
