@@ -22,6 +22,6 @@ Archive raw chỉ bị xóa sau khi file compact được ghi nguyên tử và x
 toàn bộ khóa `mã + ngày + phút` đã được bảo toàn.
 
 Phạm vi của bản hiện tại được ghi trong `historical_quotes.manifest.json`:
-25/11 là phiên thu một phần (10 mã), còn 26/11, 27/11 và 30/11 có đủ 30 mã.
+25/11 là phiên thu một phần (10 mã), còn 26/11, 27/11, 30/11 và 01/12 có đủ 30 mã.
 Đây là dữ liệu thật, không tự bổ sung mẫu thiếu; vì vậy mã chưa đủ năm phiên vẫn
 hiển thị lịch sử nhưng chưa có điểm rủi ro cho tới khi thu đủ baseline.
